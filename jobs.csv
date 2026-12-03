@@ -2,7 +2,7 @@ TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
 DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,2,Dec 1 note attaches invoice 172537-066-02
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,1,Visit Dec 2; Eloy logged a note that day
 ELOY,2942,MINT / Decatur,"Connect Cavitron units Op1 and Op2; Op8 Cavitron leaking water (Mint job #13649)",UPCOMING,0,"Visit Dec 4, 2:00 PM"
-ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,"2 parts TO ORDER, not ordered yet"
+ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,"Lamp arm ordered from DHP (no ETA yet); foot water valve TO ORDER"
 ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20
 ELOY,2919,Metro Dental / Atlanta,3HP control block,WAITING PARTS,0,"Ordered on AliExpress, ETA Dec 7"
 ELOY,2891,Atlanta Emergency Dentist,"Mojave tank, V7M module and CAT5e cable (warranty)",WAITING PARTS,0,"3 parts shipped by UPS, ETA Dec 4"

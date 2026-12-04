@@ -1,7 +1,7 @@
 TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
-DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,2,Dec 1 note attaches invoice 172537-066-02
-ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,1,Visit Dec 2; Eloy logged a note that day
-ELOY,2942,MINT / Decatur,"Connect Cavitron units Op1 and Op2; Op8 Cavitron leaking water (Mint job #13649)",UPCOMING,0,"Visit Dec 4, 2:00 PM"
+DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,3,Dec 1 note attaches invoice 172537-066-02
+ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,2,Visit Dec 2; Eloy logged a note that day
+ELOY,2942,MINT / Decatur,"Connect Cavitron units Op1 and Op2; Op8 Cavitron leaking water (Mint job #13649)",TODAY,0,"Visit Dec 4, 8:45 AM"
 ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,"Lamp arm ordered from DHP (no ETA yet); foot water valve TO ORDER"
 ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20
 ELOY,2919,Metro Dental / Atlanta,3HP control block,WAITING PARTS,0,"Ordered on AliExpress, ETA Dec 7"
@@ -12,6 +12,7 @@ ELOY,2898,Dental Now 14 / Norcross,"10 handpieces (3 air, 7 electric)",IN SHOP,0
 ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,"Picked up Nov 19, sent out for repair"
 ELOY / JOSE,2472,SMC Southside / Atlanta,Quarterly water quality test,UPCOMING,0,"Jan 27, 2027, 9:00 AM. Room 4 tested positive twice in July"
 ELOY / JOSE,2471,SMC Southside / Atlanta,"Annual water filters, water shock and water test",UPCOMING,0,"Apr 1, 2027, 9:00 AM"
-JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,WAITING PARTS,13,2 Solmetex amalgam separators shipped (UPS). Overdue Nov 20 visit is unassigned in Jobber
+JOSE,2943,Bullseye Auction / Tucker,Pick up 2 items,TODAY,0,"Visit Dec 4, 8:00 AM; invoice 171239-007-01"
+JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,WAITING PARTS,14,2 Solmetex amalgam separators shipped (UPS) ETA Dec 7. One X-ray and machine-room remote connections still missing. Overdue Nov 20 visit is unassigned in Jobber
 JOSE,2939,White Oak Pediatric / Newnan,AirStar 70 compressor pressure switch,WAITING PARTS,0,"Part TO ORDER, not ordered yet"
 JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19

@@ -4,23 +4,30 @@ DANIEL,2944,MINT / Decatur Ortho,Mint scheduled visit,UPCOMING,0,"Visit Dec 7, 8
 DANIEL,2948,MINT / College Park,Mint scheduled visit,UPCOMING,0,"Visit Dec 8, 8:00 AM"
 DANIEL,2949,MINT / College Park,Mint scheduled visit,UPCOMING,0,"Visit Dec 8, 11:00 AM"
 DANIEL,2950,MINT / Morrow,Mint scheduled visit,UPCOMING,0,"Visit Dec 8, 2:00 PM"
+DANIEL,2955,MINT / Midtown,Mint scheduled visit,UPCOMING,0,"Visit Dec 7, 2:00 PM"
+DANIEL,2954,MINT / Midtown,Mint scheduled visit,UPCOMING,0,"Visit Dec 9, 8:00 AM"
+DANIEL,2958,MINT / Midtown,Mint scheduled visit,UPCOMING,0,"Visit Dec 14, 8:00 AM"
+DANIEL,2959,MINT / Midtown,Mint scheduled visit,UPCOMING,0,"Visit Dec 14, 11:00 AM"
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,2,Visit Dec 2; Eloy logged a note that day
 ELOY,2942,MINT / Decatur,"Connect Cavitron units Op1 and Op2; Op8 Cavitron leaking water (Mint job #13649)",TODAY,0,"Visit Dec 4, 8:45 AM; Eloy picked up a Scalex 830 and a SibronEndo Touch and Heat for repair"
 ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,"Lamp arm shipped by UPS from DHP (no ETA yet); foot water valve TO ORDER"
-ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20
+ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20 (14 days ago)
 ELOY,2919,Metro Dental / Atlanta,3HP control block,WAITING PARTS,0,"Ordered on AliExpress, ETA Dec 7"
 ELOY,2891,Atlanta Emergency Dentist,"Mojave tank, V7M module and CAT5e cable (warranty)",WAITING PARTS,0,"3 parts ordered (UPS), ETA Dec 4"
-ELOY,2923,MINT / Tucker,Electric handpiece Op3,IN SHOP,0,Picked up Nov 24
-ELOY,2883,MINT / College Park,Electric handpiece motor Op4,IN SHOP,0,Picked up Nov 5
-ELOY,2898,Dental Now 14 / Norcross,"10 handpieces (3 air, 7 electric)",IN SHOP,0,Picked up Nov 17
-ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,"Picked up Nov 19, sent out for repair"
+ELOY,2923,MINT / Tucker,Electric handpiece Op3,IN SHOP,0,Picked up Nov 24 (10 days ago)
+ELOY,2883,MINT / College Park,Electric handpiece motor Op4,IN SHOP,0,Picked up Nov 5 (29 days ago)
+ELOY,2898,Dental Now 14 / Norcross,"10 handpieces (3 air, 7 electric)",IN SHOP,0,Picked up Nov 17 (17 days ago)
+ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,"Picked up Nov 19 (15 days ago), sent out for repair"
 ELOY,2945,MINT / Lilburn,Mint scheduled visit,UPCOMING,0,"Visit Dec 7, 8:00 AM"
 ELOY,2946,MINT / Lilburn,Mint scheduled visit,UPCOMING,0,"Visit Dec 7, 11:00 AM"
 ELOY,2947,MINT / College Park,Mint scheduled visit,UPCOMING,0,"Visit Dec 7, 2:00 PM"
 ELOY,2952,MINT / Morrow,Mint scheduled visit,UPCOMING,0,"Visit Dec 9, 11:00 AM"
+ELOY,2953,MINT / Midtown,Mint scheduled visit,UPCOMING,0,"Visit Dec 9, 8:00 AM"
 ELOY / JOSE,2472,SMC Southside / Atlanta,Quarterly water quality test,UPCOMING,0,"Jan 27, 2027, 9:00 AM. Room 4 tested positive twice in July"
 ELOY / JOSE,2471,SMC Southside / Atlanta,"Annual water filters, water shock and water test",UPCOMING,0,"Apr 1, 2027, 9:00 AM"
-JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,WAITING PARTS,14,2 Solmetex amalgam separators shipped (UPS) ETA Dec 7. One X-ray and machine-room remote connections still missing. Overdue Nov 20 visit is unassigned in Jobber
+JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,WAITING PARTS,14,"2 Solmetex amalgam separators shipped (UPS) ETA Dec 7. Daniel Dec 4: X-rays working; printer auto buttons still need checking. Overdue Nov 20 visit is unassigned in Jobber"
 JOSE,2951,MINT / Morrow,Mint scheduled visit,UPCOMING,0,"Visit Dec 9, 8:00 AM"
 JOSE,2939,White Oak Pediatric / Newnan,AirStar 70 compressor pressure switch,WAITING PARTS,0,"Part TO ORDER, not ordered yet"
-JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19
+JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (15 days ago)
+JOSE,2956,MINT / Midtown,Mint scheduled visit,UPCOMING,0,"Visit Dec 10, 8:00 AM"
+JOSE,2957,MINT / Midtown,Mint scheduled visit,UPCOMING,0,"Visit Dec 11, 2:00 PM"

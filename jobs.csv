@@ -2,7 +2,10 @@ TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
 DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,7,Dec 1 note attaches invoice 172537-066-02
 DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,TODAY,0,"Visit Dec 8, 8:00 AM"
 DANIEL,2962,MINT / Tucker,Pump room pump stopped running (Mint job #13688),UPCOMING,0,"Visit Dec 9, 11:00 AM"
+DANIEL / JOSE,2931,Atlanta Emergency Dentist / Marietta,Deliver and install pump,TODAY,0,"Visit Dec 8, 2:00 PM"
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,6,Visit Dec 2; Eloy logged a note that day
+ELOY,2967,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,TODAY,0,Visit Dec 8
+ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,TODAY,0,"Visit Dec 8, 2:45 PM"
 ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,"Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (4 days ago)"
 ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,Lamp arm shipped by UPS from DHP (no ETA yet); foot water valve TO ORDER
 ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20 (18 days ago)

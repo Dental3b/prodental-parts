@@ -1,19 +1,23 @@
 TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
-DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,6,Dec 1 note attaches invoice 172537-066-02
-ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,5,Visit Dec 2; Eloy logged a note that day
-ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,"Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (3 days ago)"
+DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,7,Dec 1 note attaches invoice 172537-066-02
+DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,TODAY,0,"Visit Dec 8, 8:00 AM"
+DANIEL,2962,MINT / Tucker,Pump room pump stopped running (Mint job #13688),UPCOMING,0,"Visit Dec 9, 11:00 AM"
+ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,6,Visit Dec 2; Eloy logged a note that day
+ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,"Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (4 days ago)"
 ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,Lamp arm shipped by UPS from DHP (no ETA yet); foot water valve TO ORDER
-ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20 (17 days ago)
-ELOY,2919,Metro Dental / Atlanta,3HP control block,WAITING PARTS,0,"Ordered on AliExpress, ETA Dec 7"
-ELOY,2923,MINT / Tucker,Electric handpiece Op3,IN SHOP,0,Picked up Nov 24 (13 days ago)
-ELOY,2883,MINT / College Park,Electric handpiece motor Op4,IN SHOP,0,Picked up Nov 5 (32 days ago)
-ELOY,2898,Dental Now 14 / Norcross,"10 handpieces (3 air, 7 electric)",IN SHOP,0,Picked up Nov 17 (20 days ago)
-ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,"Picked up Nov 19 (18 days ago), sent out for repair"
-ELOY,2955,MINT / Smyrna,"6 ultrasonic scalers, 2 electric handpieces, clogged nano box motor",IN SHOP,0,"Picked up Dec 7 (today)"
-ELOY,2956,SMC Main Center / OBGYN 2nd floor,Drop off M1 loader and pick up the client's loader,IN SHOP,0,"Picked up Dec 7 (today)"
-ELOY,2960,Dental 3B / Brookhaven,Deliver M11 gaskets,TODAY,0,"Visit Dec 7, 5:30 PM"
+ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20 (18 days ago)
+ELOY,2923,MINT / Tucker,Electric handpiece Op3,IN SHOP,0,Picked up Nov 24 (14 days ago)
+ELOY,2883,MINT / College Park,Electric handpiece motor Op4,IN SHOP,0,Picked up Nov 5 (33 days ago)
+ELOY,2898,Dental Now 14 / Norcross,"10 handpieces (3 air, 7 electric)",IN SHOP,0,Picked up Nov 17 (21 days ago)
+ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,"Picked up Nov 19 (19 days ago), sent out for repair"
+ELOY,2955,MINT / Smyrna,"6 ultrasonic scalers, 2 electric handpieces, clogged nano box motor",IN SHOP,0,"Picked up Dec 7 (1 day ago)"
+ELOY,2956,SMC Main Center / OBGYN 2nd floor,Drop off M1 loader and pick up the client's loader,IN SHOP,0,"Picked up Dec 7 (1 day ago)"
+ELOY,2960,Dental 3B / Brookhaven,Deliver M11 gaskets,DELAYED,1,"Visit Dec 7, 5:30 PM"
+ELOY,2965,MINT / Tucker,Suction pumps not responding,TODAY,0,"Visit Dec 8, 10:30 AM"
 ELOY,2953,MINT / Midtown,Pano swap from Norcross (Mint job #13671),UPCOMING,0,"Visit Dec 9, 8:00 AM"
 ELOY / JOSE,2472,SMC Southside / Atlanta,Quarterly water quality test,UPCOMING,0,"Jan 27, 2027, 9:00 AM. Room 4 tested positive twice in July"
 ELOY / JOSE,2471,SMC Southside / Atlanta,"Annual water filters, water shock and water test",UPCOMING,0,"Apr 1, 2027, 9:00 AM"
-JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,DELAYED,17,2 Solmetex amalgam separators delivered Dec 7. Daniel Dec 4: X-rays working; printer auto buttons still need checking. Overdue Nov 20 visit is unassigned in Jobber
-JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (18 days ago)
+JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,DELAYED,18,2 Solmetex amalgam separators delivered Dec 7. Daniel Dec 4: X-rays working; printer auto buttons still need checking. Overdue Nov 20 visit is unassigned in Jobber
+JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (19 days ago)
+JOSE,2963,MINT / Tucker,Pump room pump stopped running (Mint job #13688),UPCOMING,0,"Visit Dec 9, 2:00 PM"
+JOSE,2964,MINT / Tucker,Pump room pump stopped running (Mint job #13688),UPCOMING,0,"Visit Dec 9, 2:00 PM"

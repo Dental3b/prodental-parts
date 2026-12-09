@@ -2,9 +2,9 @@ TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
 DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,8,Dec 1 note attaches invoice 172537-066-02
 DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,DELAYED,1,"Visit Dec 8, 8:00 AM"
 DANIEL / JOSE,2971,Pro Dental Repair shop,Pending repairs,TODAY,0,"Visit Dec 9, 8:00 AM"
+DANIEL,2973,Asher Ardelle / Kennesaw,"Chair #2 will not move up or down",UPCOMING,0,"Visit Dec 11, 2:00 PM"
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,7,Visit Dec 2; Eloy logged a note that day
 ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,DELAYED,1,"Visit Dec 8, 2:45 PM"
-ELOY,2968,Alliance Dental / Stockbridge,Issues with dental chair delivery unit,TODAY,0,"Visit Dec 9, 8:45 AM"
 ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,"Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (5 days ago)"
 ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,Lamp arm shipped by UPS from DHP (no ETA yet); foot water valve TO ORDER
 ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,3 parts TO ORDER; scaler in the shop since Nov 20 (19 days ago)
@@ -19,5 +19,7 @@ ELOY,2960,Dental 3B / Brookhaven,Deliver M11 gaskets,DELAYED,2,"Visit Dec 7, 5:3
 ELOY,2972,Henry Nguyen / Norcross,Operatory delivery units and air/water syringes,UPCOMING,0,"Visit Dec 16, 11:00 AM"
 ELOY / JOSE,2472,SMC Southside / Atlanta,Quarterly water quality test,UPCOMING,0,"Jan 27, 2027, 9:00 AM. Room 4 tested positive twice in July"
 ELOY / JOSE,2471,SMC Southside / Atlanta,"Annual water filters, water shock and water quality test",UPCOMING,0,"Apr 1, 2027, 9:00 AM"
+ELOY,2974,Asher Ardelle / Kennesaw,"Chair #2 will not move up or down",UPCOMING,0,"Visit Dec 11, 2:00 PM"
 JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,DELAYED,19,2 Solmetex amalgam separators delivered Dec 7. Daniel Dec 4: X-rays working; printer auto buttons still need checking. Overdue Nov 20 visit is unassigned in Jobber
 JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (20 days ago)
+JOSE,2975,Asher Ardelle / Kennesaw,"Chair #2 will not move up or down",UPCOMING,0,"Visit Dec 11, 2:00 PM"

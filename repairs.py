@@ -124,7 +124,7 @@ def pickup_date(value: str):
         return pd.NaT
 
 
-TECHS = ["DANIEL", "ELOY", "JOSE"]
+TECHS = ["DANIEL", "ELOY", "JOSE", "TALLER"]
 SUMMARY_COLS = ["SHOP", "SENT"]
 
 

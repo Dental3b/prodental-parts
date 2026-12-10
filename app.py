@@ -49,7 +49,7 @@ SUM_TD = (
     "text-align:center;background:#fff;color:#111;font-weight:700;"
     "border:1px solid #ccc;padding:0 4px;line-height:1.1;font-size:10px"
 )
-TECHS = ["DANIEL", "ELOY", "JOSE"]
+TECHS = ["DANIEL", "ELOY", "JOSE", "TALLER"]
 SUMMARY_ROWS = ["TO ORDER", "ORDERED", "SHIPPED"]
 
 st.set_page_config(

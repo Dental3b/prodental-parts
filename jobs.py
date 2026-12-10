@@ -16,7 +16,7 @@ STATUS_BG = {
     "UPCOMING": "#ffffff",
 }
 STATUS_RANK = {"DELAYED": 0, "WAITING PARTS": 1, "TODAY": 2, "IN SHOP": 3, "SENT OUT": 4, "UPCOMING": 5}
-TECHS = ["DANIEL", "ELOY", "JOSE"]
+TECHS = ["DANIEL", "ELOY", "JOSE", "TALLER"]
 TH = (
     "background:#000;color:#fff;font-weight:700;text-align:center;"
     "border:1px solid #000;padding:2px 4px;line-height:1.15;font-size:12px"

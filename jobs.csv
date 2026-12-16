@@ -1,6 +1,8 @@
 TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
 DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,15,Dec 1 note attaches invoice 172537-066-02
 DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,WAITING PARTS,8,"Visit Dec 8; valve (Grainger order #1607256921) SHIPPED, was ready for pickup at Grainger Norcross until Dec 15"
+DANIEL,2994,MINT / Tucker,2 Cavitron unit repairs (Ticket 13790),UPCOMING,0,"Dec 18, 8:00 AM"
+DANIEL,2998,MINT / Midtown,Cavitron unit repair (Ticket 13795),UPCOMING,0,"Dec 18, 11:00 AM"
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,14,Visit Dec 2; Eloy logged a note that day
 ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,DELAYED,8,"Visit Dec 8, 2:45 PM"
 ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (12 days ago)
@@ -18,11 +20,16 @@ ELOY,2960,Dental 3B / Brookhaven,Deliver M11 gaskets,DELAYED,9,"Visit Dec 7, 5:3
 ELOY,2983,MINT / Smyrna,Endo Promark unit not turning on (Ticket 13740),DELAYED,2,"Visit Dec 14, 4:00 PM"
 ELOY,2993,SMC Southside / Griffin,"Issues with handpieces, bring a pair of shorty loaners from the shop",TODAY,0,"Visit Dec 16, 2:30 PM"
 ELOY,2987,MINT / College Park,Patterson trimmer leaking water (Ticket 13752),TODAY,0,"Visit Dec 16, 10:45 AM"
+ELOY,2997,MINT / Smyrna,Cavitron unit repair (Ticket 13794),UPCOMING,0,"Dec 18, 11:00 AM"
 DANIEL / JOSE,2989,METRO DENTAL LLC / Atlanta,Equipment installation,WAITING PARTS,0,"Visit Dec 15 done; new hoses, compressor connections and broken parts (chewed by mice) TO ORDER, quantity still to be defined"
 ELOY / JOSE,2471,SMC Southside / Atlanta,"Annual water filters, water shock and water quality test",UPCOMING,0,"Apr 1, 2027, 9:00 AM"
 JOSE,2472,SMC Southside / Atlanta,Quarterly water quality test,UPCOMING,0,"Jan 27, 2027, 9:00 AM. Room 4 tested positive twice in July"
 JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,DELAYED,26,"2 Solmetex amalgam separators delivered Dec 7. Daniel Dec 4: X-rays working; printer auto buttons still need checking. Overdue Nov 20 visit is unassigned in Jobber. Daniel completed the Dec 16 visit"
 JOSE,2979,Dental Now 14 / Norcross,"Deliver handpieces, other repairs",WAITING PARTS,0,Visit Dec 10 done; new motor for Marathon ECO-450 polisher TO ORDER
 JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (27 days ago)
+JOSE,2936,Dental Now 14 / Norcross,Op6 chair pedal leaking,WAITING PARTS,0,Visit Dec 16 done; Op6 chair pedal replacement TO ORDER
+JOSE,2995,MINT / Decatur,Cavitron unit repair (Ticket 13791),UPCOMING,0,"Dec 18, 8:00 AM"
+JOSE,2996,MINT / College Park,Cavitron unit repair (Ticket 13793),UPCOMING,0,"Dec 18, 11:00 AM"
+JOSE,2999,MINT / Midtown,Cavitron unit repair (Ticket 13796),UPCOMING,0,"Dec 18, 2:00 PM"
 TALLER,2955,MINT / Smyrna,"9 ultrasonic scalers, 2 electric handpieces, clogged nano box motor",WAITING PARTS,0,Picked up Dec 7 (9 days ago); water valve and housing TO ORDER for a Cavitron/scaler; 2 handpieces and nano box motor still in repair
 TALLER,2958,Healthy Smiles of Lawrenceville,Nomad handheld X-ray repair,IN SHOP,0,Picked up Dec 7 (9 days ago)

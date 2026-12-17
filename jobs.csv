@@ -1,7 +1,6 @@
 TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
 DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,16,Dec 1 note attaches invoice 172537-066-02
 DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,WAITING PARTS,9,"Visit Dec 8; valve (Grainger order #1607256921) SHIPPED, was ready for pickup at Grainger Norcross until Dec 15"
-DANIEL,3000,DHP,Take a pair of HVEs for them to try,TODAY,0,"Visit Dec 17, 8:00 AM"
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,15,Visit Dec 2; Eloy logged a note that day
 ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,DELAYED,9,"Visit Dec 8, 2:45 PM"
 ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (13 days ago)
@@ -17,7 +16,6 @@ ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,
 ELOY,2956,SMC Main Center / OBGYN 2nd floor,Drop off M1 loader and pick up the client's loader,IN SHOP,0,Picked up Dec 7 (10 days ago)
 ELOY,2960,Dental 3B / Brookhaven,Deliver M11 gaskets,DELAYED,10,"Visit Dec 7, 5:30 PM"
 ELOY,2983,MINT / Smyrna,Endo Promark unit not turning on (Ticket 13740),TODAY,0,"Visit Dec 17, 11:45 AM"
-ELOY,3001,MINT,Deliver the repaired Cavitrons,TODAY,0,"Visit Dec 17, 10:35 AM"
 DANIEL / JOSE,2989,METRO DENTAL LLC / Atlanta,Equipment installation,WAITING PARTS,0,"Visit Dec 15 done; new hoses, compressor connections and broken parts (chewed by mice) TO ORDER, quantity still to be defined"
 ELOY / JOSE,2471,SMC Southside / Atlanta,"Annual water filters, water shock and water quality test",UPCOMING,0,"Apr 1, 2027, 9:00 AM"
 JOSE,2472,SMC Southside / Atlanta,Quarterly water quality test,UPCOMING,0,"Jan 27, 2027, 9:00 AM. Room 4 tested positive twice in July"

@@ -1,6 +1,7 @@
 TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
 DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,17,Dec 1 note attaches invoice 172537-066-02
 DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,WAITING PARTS,10,"Visit Dec 8; valve (Grainger order #1607256921) SHIPPED, was ready for pickup at Grainger Norcross until Dec 15"
+DANIEL,3006,Peachtree Dental Care / Lawrenceville,Amalgam separator exchange (mechanical room),UPCOMING,0,"Dec 23, 2026, 11:00 AM"
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,16,Visit Dec 2; Eloy logged a note that day
 ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,DELAYED,10,"Visit Dec 8, 2:45 PM"
 ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (14 days ago)

@@ -1,7 +1,6 @@
 TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
 DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,17,Dec 1 note attaches invoice 172537-066-02
 DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,WAITING PARTS,10,"Visit Dec 8; valve (Grainger order #1607256921) SHIPPED, was ready for pickup at Grainger Norcross until Dec 15"
-DANIEL,3006,Peachtree Dental Care / Lawrenceville,Amalgam separator exchange (mechanical room),UPCOMING,0,"Dec 23, 2026, 11:00 AM"
 ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,16,Visit Dec 2; Eloy logged a note that day
 ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,DELAYED,10,"Visit Dec 8, 2:45 PM"
 ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,Visit Dec 4 done; DCI7176 toggle valve TO ORDER; Scalex 830 and Touch and Heat in shop since Dec 4 (14 days ago)
@@ -26,5 +25,6 @@ JOSE,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; d
 JOSE,2979,Dental Now 14 / Norcross,"Deliver handpieces, other repairs",WAITING PARTS,0,Visit Dec 10 done; new motor for Marathon ECO-450 polisher TO ORDER
 JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (29 days ago)
 JOSE,2936,Dental Now 14 / Norcross,Op6 chair pedal leaking,WAITING PARTS,0,"Visit Dec 17 done; Op6 chair pedal replacement and broken HVE suction tip (room 6) TO ORDER"
+JOSE,3006,Peachtree Dental Care / Lawrenceville,Amalgam separator exchange (mechanical room),UPCOMING,0,"Dec 23, 2026, 11:00 AM"
 TALLER,2955,MINT / Smyrna,"9 ultrasonic scalers, 2 electric handpieces, clogged nano box motor",WAITING PARTS,0,"Picked up Dec 7 (11 days ago); water valve and housing TO ORDER for a Cavitron/scaler; 2 electric handpieces (NSK Z95L E2170978, E2170650) at True Spin, est 12375 approved Dec 16; nano box motor 0BKY0012 at True Spin, est 12362 stator $795 not approved yet"
 TALLER,2958,Healthy Smiles of Lawrenceville,Nomad handheld X-ray repair,IN SHOP,0,Picked up Dec 7 (11 days ago)

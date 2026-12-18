@@ -128,10 +128,16 @@ TECHS = ["DANIEL", "ELOY", "JOSE", "TALLER"]
 SUMMARY_COLS = ["SHOP", "SENT"]
 
 
+def location_place(value: str) -> str:
+    """Summary location. A vendor on the line under SENT still counts as SENT."""
+    lines = [part.strip() for part in str(value).splitlines() if part.strip()]
+    return lines[0].upper() if lines else ""
+
+
 def summary_html(frame: pd.DataFrame) -> str:
     pending = frame[frame["STATUS"].str.strip().str.upper() != "RETURNED"]
     tech = pending["TECH"].str.strip().str.upper()
-    loc = pending["LOCATION"].str.strip().str.upper()
+    loc = pending["LOCATION"].map(location_place)
 
     def count(name: str, place: str) -> int:
         return int((tech.eq(name) & loc.eq(place)).sum())
@@ -203,6 +209,9 @@ def table_html(frame: pd.DataFrame) -> str:
                 body = customer_html(rec[col])
             elif col == "TRACKING":
                 body = tracking_html(rec[col])
+            elif col == "LOCATION":
+                lines = [part.strip() for part in str(rec[col]).splitlines() if part.strip()]
+                body = "<br>".join(html.escape(part) for part in lines)
             else:
                 body = "<br>".join(html.escape(part) for part in pieces(rec[col]))
             cells.append(f'<td style="{TD.format(bg=bg)}">{body}</td>')

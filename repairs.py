@@ -39,7 +39,7 @@ SUM_TD = (
 
 st.set_page_config(
     page_title="Pro Dental Repair – Equipment in Repair",
-    page_icon="🦷",
+    page_icon="⚙️",
     layout="wide",
     initial_sidebar_state="collapsed",
 )

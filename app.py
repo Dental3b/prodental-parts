@@ -54,7 +54,7 @@ SUMMARY_ROWS = ["TO ORDER", "ORDERED", "SHIPPED"]
 
 st.set_page_config(
     page_title="Pro Dental Repair – Parts",
-    page_icon="🦷",
+    page_icon="⚙️",
     layout="wide",
     initial_sidebar_state="collapsed",
 )

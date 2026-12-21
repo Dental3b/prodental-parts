@@ -7,6 +7,8 @@ from urllib.parse import quote
 import pandas as pd
 import streamlit as st
 
+from thumbnails import thumbnail_map
+
 CSV = Path(__file__).with_name("parts.csv")
 COLUMNS = [
     "TECH",
@@ -134,13 +136,33 @@ def summary_html(frame: pd.DataFrame) -> str:
     )
 
 
-def table_html(frame: pd.DataFrame) -> str:
+def description_html(value: str, image_url: str) -> str:
+    text = html.escape(str(value))
+    thumb = ""
+    if image_url:
+        src = html.escape(image_url, quote=True)
+        thumb = (
+            f'<img class="part-thumb" src="{src}" alt="" '
+            'referrerpolicy="no-referrer" '
+            'onerror="this.remove()">'
+        )
+    return (
+        '<div class="part-desc">'
+        f'<span class="part-thumb-slot">{thumb}</span>'
+        f'<span class="part-desc-text">{text}</span>'
+        "</div>"
+    )
+
+
+def table_html(frame: pd.DataFrame, thumbs: dict | None = None) -> str:
+    thumbs = thumbs or {}
     head = "".join(f'<th style="{TH}">{html.escape(col)}</th>' for col in COLUMNS)
     rows = []
     for rec in frame.to_dict("records"):
         cells = []
         for col in COLUMNS:
             bg = "#ffffff"
+            align = ""
             if col == "STATUS":
                 bg = STATUS_BG.get(str(rec[col]).strip().upper(), "#ffffff")
                 body = html.escape(str(rec[col]))
@@ -150,9 +172,13 @@ def table_html(frame: pd.DataFrame) -> str:
                 body = customer_html(rec[col])
             elif col == "PART":
                 body = "<br>".join(html.escape(part) for part in pieces(rec[col]))
+            elif col == "DESCRIP.":
+                key = (str(rec["VENDOR"]), str(rec["PART"]), str(rec["DESCRIP."]))
+                body = description_html(rec[col], thumbs.get(key, ""))
+                align = ";text-align:left"
             else:
                 body = html.escape(str(rec[col]))
-            cells.append(f'<td style="{TD.format(bg=bg)}">{body}</td>')
+            cells.append(f'<td style="{TD.format(bg=bg)}{align}">{body}</td>')
         rows.append("<tr>" + "".join(cells) + "</tr>")
     return (
         '<table style="border-collapse:collapse;width:100%;font-size:14px">'
@@ -181,9 +207,47 @@ st.html(
     [data-testid="stHeading"] :is(h1, h2, h3) { margin-top: 0; }
     [data-testid="stHorizontalBlock"] { align-items: flex-start; }
     [data-testid="stHorizontalBlock"] [data-testid="stElementContainer"] { margin: 0; }
+    .part-desc {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+    }
+    .part-thumb-slot {
+      flex: 0 0 40px;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .part-thumb {
+      max-width: 40px;
+      max-height: 40px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      background: #fff;
+    }
+    .part-desc-text { flex: 1 1 auto; min-width: 0; }
+    @media (max-width: 700px) {
+      .part-thumb-slot { flex-basis: 32px; width: 32px; height: 32px; }
+      .part-thumb { max-width: 32px; max-height: 32px; }
+      .part-desc { gap: 6px; }
+    }
     </style>
     """
 )
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def load_thumbnails(rows: tuple[tuple[str, str, str], ...]) -> dict:
+    records = [
+        {"VENDOR": vendor, "PART": part, "DESCRIP.": desc}
+        for vendor, part, desc in rows
+    ]
+    return thumbnail_map(records)
 
 
 @st.fragment(run_every=300)
@@ -209,7 +273,11 @@ def show_parts():
         frame.loc[~to_order & ~delivered],
         frame.loc[delivered],
     ])
-    st.html(table_html(frame))
+    thumb_keys = tuple(
+        (str(rec["VENDOR"]), str(rec["PART"]), str(rec["DESCRIP."]))
+        for rec in frame.to_dict("records")
+    )
+    st.html(table_html(frame, load_thumbnails(thumb_keys)))
     st.caption(f"parts.csv last updated {last_updated(CSV)}")
 
 

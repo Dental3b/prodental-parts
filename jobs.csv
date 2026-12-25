@@ -1,26 +1,26 @@
 TECH,JOB,CUSTOMER,WORK,STATUS,DAYS LATE,DETAIL
-DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,23,Dec 1 note attaches invoice 172537-066-02
-DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,WAITING PARTS,16,"Visit Dec 8; valve (Grainger order #1607256921) SHIPPED, was ready for pickup at Grainger Norcross until Dec 15"
-DANIEL,3007,Taller,Physical inventory,DELAYED,3,"Visit Dec 21 still open"
-DANIEL,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,DELAYED,34,"2 Solmetex amalgam separators delivered Dec 7. Daniel Dec 4: X-rays working; printer auto buttons still need checking. Overdue Nov 20 visit is unassigned in Jobber. Daniel completed the Dec 16 visit. Daniel Dec 21 visit still open: deliver and install the 2 M11"
-ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,22,Visit Dec 2; Eloy logged a note that day
-ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,DELAYED,16,"Visit Dec 8, 2:45 PM"
-ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,Visit Dec 4 done; Scalex 830 and Touch and Heat in shop since Dec 4 (20 days ago), marked waiting parts
+DANIEL,2940,MISC/OTHERS / Buford auction,"Pick up auction equipment (2 items), take the white van",DELAYED,24,Dec 1 note attaches invoice 172537-066-02
+DANIEL,2961,GRAINGER / Norcross,Pick up swing check valve,WAITING PARTS,17,"Visit Dec 8; valve (Grainger order #1607256921) SHIPPED, was ready for pickup at Grainger Norcross until Dec 15"
+DANIEL,3007,Taller,Physical inventory,DELAYED,4,"Visit Dec 21 still open"
+DANIEL,2867,Luis Campos / Peachtree Corners,Take X-rays and test their location; deliver Owandy sensor,DELAYED,35,"2 Solmetex amalgam separators delivered Dec 7. Daniel Dec 4: X-rays working; printer auto buttons still need checking. Overdue Nov 20 visit is unassigned in Jobber. Daniel completed the Dec 16 visit. Daniel Dec 21 visit still open: deliver and install the 2 M11"
+ELOY,2937,SMC Southside / Griffin,Various repairs,DELAYED,23,Visit Dec 2; Eloy logged a note that day
+ELOY,2966,Revive Dental / Alpharetta,Adec delivery unit not working and M11 making noises,DELAYED,17,"Visit Dec 8, 2:45 PM"
+ELOY,2942,MINT / Decatur,Cavitron units Op1/Op2 connected; scaler and Touch and Heat in shop,WAITING PARTS,0,Visit Dec 4 done; Scalex 830 and Touch and Heat in shop since Dec 4 (21 days ago), marked waiting parts
 ELOY,2938,Sage West Cobb (Ticket 65611),Lamp arm Op2 and foot water valve Op3,WAITING PARTS,0,Lamp arm shipped by UPS from DHP (no ETA yet); foot water valve TO ORDER
-ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,"Shorter siphon TO ORDER; syringe inserts delivered Dec 16; scaler in the shop since Nov 20 (34 days ago)"
+ELOY,2918,MINT / Decatur,"Scalex 830 scaler, plaster trap siphon, syringe inserts",WAITING PARTS,0,"Shorter siphon TO ORDER; syringe inserts delivered Dec 16; scaler in the shop since Nov 20 (35 days ago)"
 ELOY,2985,MINT / College Park,"Various jobs: Op2 and Op11 chair pedal membranes, Op3 chair temperature/massage control",WAITING PARTS,0,"Visit Dec 14 done; 2 parts TO ORDER (pedal membranes qty 2, chair temperature/massage control qty 1)"
-ELOY,2923,MINT / Tucker,Electric handpiece Op3,IN SHOP,0,Picked up Nov 24 (30 days ago)
-ELOY,2883,MINT / College Park,Electric handpiece motor Op4,SENT OUT,0,"Picked up Nov 5 (49 days ago); NSK NLX nano A2180313 at True Spin (est 12362): overhaul $285 approved Dec 16 without LED"
-ELOY,2898,Dental Now 14 / Norcross,"10 handpieces (3 air, 7 electric)",SENT OUT,0,"Picked up Nov 17 (37 days ago); at True Spin: est 12339 ($1,446, Dec 9) no approval found in email; Kavo E675L 2018-1025382 on est 12375 approved Dec 16, repaired (inv 45589, Dec 22)"
-ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,"Picked up Nov 19 (35 days ago), sent out for repair"
-ELOY,2956,SMC Main Center / OBGYN 2nd floor,Drop off M1 loader and pick up the client's loader,IN SHOP,0,Picked up Dec 7 (17 days ago)
-ELOY,3005,Floss 365 Dental / Kennesaw,Portable handheld X-ray repair (Digimed Minix-S),IN SHOP,0,Picked up Dec 21 (3 days ago)
+ELOY,2923,MINT / Tucker,Electric handpiece Op3,IN SHOP,0,Picked up Nov 24 (31 days ago)
+ELOY,2883,MINT / College Park,Electric handpiece motor Op4,SENT OUT,0,"Picked up Nov 5 (50 days ago); NSK NLX nano A2180313 at True Spin (est 12362): overhaul $285 approved Dec 16 without LED"
+ELOY,2898,Dental Now 14 / Norcross,"10 handpieces (3 air, 7 electric)",SENT OUT,0,"Picked up Nov 17 (38 days ago); at True Spin: est 12339 ($1,446, Dec 9) no approval found in email; Kavo E675L 2018-1025382 on est 12375 approved Dec 16, repaired (inv 45589, Dec 22)"
+ELOY,2920,Sweet Water Family Dentistry,Cocoon DX-7017 portable X-ray,SENT OUT,0,"Picked up Nov 19 (36 days ago), sent out for repair"
+ELOY,2956,SMC Main Center / OBGYN 2nd floor,Drop off M1 loader and pick up the client's loader,IN SHOP,0,Picked up Dec 7 (18 days ago)
+ELOY,3005,Floss 365 Dental / Kennesaw,Portable handheld X-ray repair (Digimed Minix-S),IN SHOP,0,Picked up Dec 21 (4 days ago)
 ELOY,2983,MINT / Smyrna,Endo Promark unit not turning on (Ticket 13740),WAITING PARTS,0,"Visit Dec 17 done; Endo ProMark pedal ORDERED on eBay Dec 20, ETA Jan 5 - Jan 12, 2027"
 DANIEL / JOSE,2989,METRO DENTAL LLC / Atlanta,Equipment installation,WAITING PARTS,0,"Visit Dec 15 done; new hoses, compressor connections and broken parts (chewed by mice) TO ORDER, quantity still to be defined"
 ELOY / JOSE,2471,SMC Southside / Atlanta,"Annual water filters, water shock and water quality test",UPCOMING,0,"Apr 1, 2027, 9:00 AM"
 JOSE,2472,SMC Southside / Atlanta,Quarterly water quality test,UPCOMING,0,"Jan 27, 2027, 9:00 AM. Room 4 tested positive twice in July"
 JOSE,2979,Dental Now 14 / Norcross,"Deliver handpieces, other repairs",WAITING PARTS,0,Visit Dec 10 done; Dec 23 new Marathon ECO-450 motor installed but now only turns right; Jose recommends replacing the whole unit (TO ORDER)
-JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (35 days ago)
+JOSE,2916,Pro Dental Repair shop,Loaner air compressor,IN SHOP,0,Picked up Nov 19 (36 days ago)
 JOSE,2936,Dental Now 14 / Norcross,Op6 chair pedal leaking,WAITING PARTS,0,"Visit Dec 23 done; Op6 chair pedal replacement and broken HVE suction tip (room 6) TO ORDER"
-TALLER,2955,MINT / Smyrna,"2 electric handpieces, clogged nano box motor (9 scalers returned)",WAITING PARTS,0,"Picked up Dec 7 (17 days ago); water valve and housing TO ORDER for a Cavitron/scaler; 2 electric handpieces (NSK Z95L E2170978, E2170650) at True Spin, est 12375 approved Dec 16, repaired (inv 45589, Dec 22); nano box motor 0BKY0012 at True Spin, est 12362 stator $795 not approved yet"
-TALLER,2958,Healthy Smiles of Lawrenceville,Nomad handheld X-ray repair,IN SHOP,0,Picked up Dec 7 (17 days ago)
+TALLER,2955,MINT / Smyrna,"2 electric handpieces, clogged nano box motor (9 scalers returned)",WAITING PARTS,0,"Picked up Dec 7 (18 days ago); water valve and housing TO ORDER for a Cavitron/scaler; 2 electric handpieces (NSK Z95L E2170978, E2170650) at True Spin, est 12375 approved Dec 16, repaired (inv 45589, Dec 22); nano box motor 0BKY0012 at True Spin, est 12362 stator $795 not approved yet"
+TALLER,2958,Healthy Smiles of Lawrenceville,Nomad handheld X-ray repair,IN SHOP,0,Picked up Dec 7 (18 days ago)
